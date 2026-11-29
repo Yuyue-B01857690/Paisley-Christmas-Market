@@ -22,7 +22,10 @@ if (!process.env.DATABASE_URL || !process.env.JWT_SECRET) {
 app.use(helmet());
 app.use(cors
 ({
-  origin: "https://paisley-christmas-market-nousv87yb-wwj01.vercel.app",
+  origin: [
+    "https://paisley-christmas-market-nousv87yb-wwj01.vercel.app",
+    "https://paisley-christmas-market-3dc7iv5rw-wwj01.vercel.app"
+  ],
   methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"]
 }));
