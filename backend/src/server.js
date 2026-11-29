@@ -24,7 +24,8 @@ app.use(cors
 ({
   origin: [
     "https://paisley-christmas-market-nousv87yb-wwj01.vercel.app",
-    "https://paisley-christmas-market-3dc7iv5rw-wwj01.vercel.app"
+    "https://paisley-christmas-market-3dc7iv5rw-wwj01.vercel.app",
+    "https://paisley-christmas-market-xi.vercel.app"
   ],
   methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
   allowedHeaders: ["Content-Type", "Authorization"]
