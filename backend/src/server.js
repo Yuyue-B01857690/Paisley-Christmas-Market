@@ -20,10 +20,11 @@ if (!process.env.DATABASE_URL || !process.env.JWT_SECRET) {
 }
 
 app.use(helmet());
-app.use(cors({
-  origin: process.env.CLIENT_ORIGIN
-    ? process.env.CLIENT_ORIGIN.split(",").map(value => value.trim())
-    : "http://localhost:5173"
+app.use(cors
+({
+  origin: "https://paisley-christmas-market-nousv87yb-wwj01.vercel.app",
+  methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"]
 }));
 app.use(express.json({ limit: "1mb" }));
 
