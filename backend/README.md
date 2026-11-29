@@ -16,7 +16,7 @@ Backend proof-of-concept for CW2. Stack: Node.js, Express, PostgreSQL, JWT.
 6. Run `npm run db:init`.
 7. Run `npm run db:seed`.
 8. Run `npm run dev`.
-9. Visit `http://localhost:5000/api/health`.
+9. Visit `https://paisley-christmas-market.onrender.com/api/health`.
 
 ## API endpoints
 

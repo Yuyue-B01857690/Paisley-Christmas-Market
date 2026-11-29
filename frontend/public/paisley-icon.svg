@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#304b3a"/>
+  <text
+    x="32"
+    y="43"
+    font-family="Georgia, serif"
+    font-size="38"
+    font-weight="bold"
+    text-anchor="middle"
+    fill="#ffffff">P</text>
+  <path
+    d="M47 9 L49.5 15 L55 17.5 L49.5 20 L47 26 L44.5 20 L39 17.5 L44.5 15 Z"
+    fill="#d9bd78"/>
+</svg>

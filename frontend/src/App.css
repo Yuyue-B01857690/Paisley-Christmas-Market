@@ -1,4 +1,33 @@
+/* Trader application form input visibility fix */
 
+input,
+select,
+textarea {
+  color: #263b30 !important;
+  background-color: #ffffff !important;
+  -webkit-text-fill-color: #263b30 !important;
+  opacity: 1 !important;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #777777 !important;
+  -webkit-text-fill-color: #777777 !important;
+  opacity: 1 !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #304b3a !important;
+  box-shadow: 0 0 0 2px rgba(48, 75, 58, 0.15);
+}
+
+select option {
+  color: #263b30 !important;
+  background-color: #ffffff !important;
+}
 .website {
   width: 100%;
   overflow: hidden;

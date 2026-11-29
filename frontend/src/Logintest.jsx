@@ -2,7 +2,7 @@ import { useState } from 'react'
 import './AdminDashboard.css'
 
 const API_BASE_URL =
-  import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+  import.meta.env.VITE_API_URL || 'https://paisley-christmas-market.onrender.com/api'
 
 function Logintest({ onLogin }) {
   const [email, setEmail] = useState('')
