@@ -42,7 +42,7 @@ const loginLimiter = rateLimit({
 
 app.get("/", (req, res) => {
   res.json({
-    message: "Paisley Christmas Markets API is running.",
+    message: "Paisley Christmas Market API is running.",
     health: "/api/health"
   });
 });

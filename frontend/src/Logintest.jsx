@@ -49,7 +49,7 @@ function Logintest({ onLogin }) {
   return (
     <div className="admin-login-card">
       <div className="admin-login-heading">
-        <p>PAISLEY CHRISTMAS MARKETS</p>
+        <p>PAISLEY CHRISTMAS MARKET</p>
         <h1>Administrator Login</h1>
         <span>Sign in to manage the Christmas market.</span>
       </div>

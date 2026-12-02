@@ -59,7 +59,7 @@ function AdminDashboard({ user, onLogout, onBackHome }) {
       <main className="admin-content">
         <header className="admin-header">
           <div>
-            <p>PAISLEY CHRISTMAS MARKETS / ADMINISTRATION</p>
+            <p>Paisley Christmas Market / ADMINISTRATION</p>
             <h1>
               {activeSection === 'overview' && 'Dashboard'}
               {activeSection === 'stalls' && 'Manage Stalls'}
@@ -81,7 +81,7 @@ function AdminDashboard({ user, onLogout, onBackHome }) {
               <div>
                 <p className="admin-kicker">WELCOME BACK</p>
                 <h2>Hello, {displayName}!</h2>
-                <p>You are now signed in to the Paisley Christmas Markets admin area.</p>
+                <p>You are now signed in to the Paisley Christmas Market admin area.</p>
               </div>
               <span className="admin-welcome-decoration">✦</span>
             </section>

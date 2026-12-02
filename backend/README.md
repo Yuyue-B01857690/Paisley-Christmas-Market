@@ -1,4 +1,4 @@
-# Paisley Christmas Markets – Person B Backend
+# Paisley Christmas Market – Person B Backend
 
 Backend proof-of-concept for CW2. Stack: Node.js, Express, PostgreSQL, JWT.
 

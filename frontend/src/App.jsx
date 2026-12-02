@@ -154,7 +154,7 @@ function App() {
 
           <p className="hero-description">
             Discover festive stalls, seasonal treats
-            and special events at Paisley Christmas Markets.
+            and special events at Paisley Christmas Market.
           </p >
 
           <div className="hero-buttons">
@@ -377,7 +377,7 @@ function App() {
           <h2>Everything You Need to Know</h2>
           <p>
             Plan your visit and enjoy a wonderful Christmas
-            experience at Paisley Christmas Markets.
+            experience at Paisley Christmas Market.
           </p >
         </div>
 
@@ -413,9 +413,9 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <h3>PAISLEY CHRISTMAS MARKETS</h3>
+        <h3>PAISLEY CHRISTMAS MARKET</h3>
         <p>A little festive magic for everyone.</p >
-        <p>© 2026 Paisley Christmas Markets</p >
+        <p>© 2026 Paisley Christmas Market</p >
       </footer>
 
     </div>

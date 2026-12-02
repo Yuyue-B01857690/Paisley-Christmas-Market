@@ -2,7 +2,7 @@
   "name": "paisley-christmas-market-backend",
   "version": "1.0.0",
   "private": true,
-  "description": "CW2 proof-of-concept backend for Paisley Christmas Markets",
+  "description": "CW2 proof-of-concept backend for Paisley Christmas Market",
   "main": "src/server.js",
   "scripts": {
     "dev": "nodemon src/server.js",
